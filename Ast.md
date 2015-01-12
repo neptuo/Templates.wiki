@@ -1,0 +1,1 @@
+AST (= Abstract Syntax Tree) is a simple and thin layer between [[template parsing|Parsing]] and [[code generation|CodeGeneration]]. It acts like the abstraction of input syntax and target code generation and enables using same parsers with different code generation and from the other side, same generator for different syntax parsers. 
