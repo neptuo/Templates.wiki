@@ -1,5 +1,3 @@
-# Templates
-
 This library works like a template for templating systems. Project Neptuo.Templates.Compilation provides pipeline for parsing, compiling and executing templates.
 
 Template processing typically consists of these steps:
