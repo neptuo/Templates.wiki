@@ -4,7 +4,7 @@ Template processing typically consists of these steps:
 
 1. [[Parse template file and create AST|Parsing]]
 2. [[Pre-process AST|Ast]] - optional
-3. [[Generate target source code from syntax free AST|CodeGenerating]]
+3. [[Generate target source code from syntax free AST|CodeGeneration]]
 4. [[Compile generated source code|CodeCompilation]] - optional for compiled languages
 5. [[Execute compiled code|Execution]]
 
